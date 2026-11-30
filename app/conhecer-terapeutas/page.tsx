@@ -606,6 +606,7 @@ export default function ConhecerTerapeutasPage() {
                     )}
                   </span>
                   <strong>{normalizarNome(terapeuta.nome) === "pollyana de oliveira" ? "Pollyana de Oliveira" : terapeuta.nome.trim().split(/\s+/).slice(0, 2).map((parte) => parte.charAt(0).toLocaleUpperCase("pt-BR") + parte.slice(1).toLocaleLowerCase("pt-BR")).join(" ")}</strong>
+                  <span className="seloTerapeuta">TERAPEUTA AURAMEETS</span>
                   {terapeuta.especialidades.length > 0 ? (
                     <span className="especialidadesTerapeuta">{terapeuta.especialidades.map((nome) => (
                       <span className="profissaoTerapeuta" key={nome}>{nome}</span>
@@ -1720,6 +1721,16 @@ export default function ConhecerTerapeutasPage() {
           width: calc(100% - 36px); box-sizing: border-box;
           min-height: 52px; padding: 12px; border-radius: 12px;
           text-align: center; line-height: 1.4;
+        }
+
+        .home3 .cartaoTerapeuta .seloTerapeuta {
+          display: inline-flex; align-items: center; justify-content: center;
+          align-self: center; max-width: calc(100% - 36px);
+          box-sizing: border-box; margin: 0 18px 16px; padding: 7px 14px;
+          border-radius: 100px; background: #f0e4ff; color: #652d91;
+          font-family: Arial, Helvetica, sans-serif; font-size: 11px;
+          font-weight: 700; letter-spacing: .6px; line-height: 1.4;
+          text-align: center;
         }
       `}</style>
     </main>
