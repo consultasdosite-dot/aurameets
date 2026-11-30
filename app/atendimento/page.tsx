@@ -37,7 +37,7 @@ export default function AtendimentoTeste() {
             AJUDE A ESCOLHER
           </a>
 
-          <Link href="/terapias" className="botao roxo">TERAPIAS ON LINE</Link>
+          <Link href="/terapias" className="botao roxo">ESCOLHA POR TERAPIAS</Link>
 
           <Link href="/fala-sistemica" className="botao roxo">FALA SISTÊMICA</Link>
         </div>

@@ -53,7 +53,7 @@ function linkWhatsAppTerapeuta(telefone: string | null | undefined): string | nu
       : /^\d{10,11}$/.test(numero)
         ? `55${numero}`
         : numero;
-  const mensagem = "Olá! Conheci seu perfil na AuraMeets e gostaria de agendar minha primeira sessão pelo valor social de R$ 35,00.";
+  const mensagem = "Olá! Conheci seu perfil na AuraMeets e gostaria de agendar minha Experiência Terapêutica: primeira sessão por R$ 35,00.";
   return `https://wa.me/${internacional}?text=${encodeURIComponent(mensagem)}`;
 }
 
@@ -324,203 +324,203 @@ export default function ConhecerTerapeutasPage() {
               busca: "fernanda miranda",
               nome: "Fernanda Miranda",
               data: "SEGUNDA-FEIRA • 02/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM FERNANDA MIRANDA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM FERNANDA MIRANDA",
               descricao: "Conheça o perfil da profissional e saiba mais sobre sua experiência.",
             },
             "2026-11-03": {
               busca: "danyela",
               nome: "Danyela",
               data: "TERÇA-FEIRA • 03/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM DANYELA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM DANYELA",
               descricao: "Conheça o perfil da profissional e saiba mais sobre sua experiência.",
             },
             "2026-11-04": {
               busca: "kassia",
               nome: "Kássia",
               data: "QUARTA-FEIRA • 04/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM KÁSSIA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM KÁSSIA",
               descricao: "Conheça o perfil da profissional e saiba mais sobre sua experiência.",
             },
             "2026-11-09": {
               busca: "milena",
               nome: "Milena",
               data: "SEGUNDA-FEIRA • 09/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM MILENA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM MILENA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-10": {
               busca: "renata martins",
               nome: "Renata Martins",
               data: "TERÇA-FEIRA • 10/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RENATA MARTINS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RENATA MARTINS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-11": {
               busca: "danyela",
               nome: "Danyela Norenlay",
               data: "QUARTA-FEIRA • 11/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM DANYELA NORENLAY",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM DANYELA NORENLAY",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-12": {
               busca: "ricardo",
               nome: "Ricardo",
               data: "QUINTA-FEIRA • 12/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RICARDO",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RICARDO",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-13": {
               busca: "semiramis",
               nome: "Semiramis",
               data: "SEXTA-FEIRA • 13/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM SEMIRAMIS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM SEMIRAMIS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-14": {
               busca: "alzira",
               nome: "Alzira",
               data: "SÁBADO • 14/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM ALZIRA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM ALZIRA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-15": {
               busca: "tyemi",
               nome: "Tyemi",
               data: "DOMINGO • 15/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM TYEMI",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM TYEMI",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-16": {
               busca: "oscar ahumada",
               nome: "Oscar Ahumada",
               data: "SEGUNDA-FEIRA • 16/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM OSCAR AHUMADA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM OSCAR AHUMADA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-17": {
               busca: "fernanda",
               nome: "Fernanda",
               data: "TERÇA-FEIRA • 17/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM FERNANDA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM FERNANDA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-18": {
               busca: "kassia",
               nome: "Kassia",
               data: "QUARTA-FEIRA • 18/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM KASSIA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM KASSIA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-19": {
               busca: "renatta godoi",
               nome: "Renatta Godoi",
               data: "QUINTA-FEIRA • 19/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RENATTA GODOI",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RENATTA GODOI",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-20": {
               busca: "renata martins",
               nome: "Renata Martins",
               data: "SEXTA-FEIRA • 20/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RENATA MARTINS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RENATA MARTINS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-21": {
               busca: "tyemi",
               nome: "Tyemi",
               data: "SÁBADO • 21/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM TYEMI",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM TYEMI",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-22": {
               busca: "ricardo",
               nome: "Ricardo",
               data: "DOMINGO • 22/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RICARDO",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RICARDO",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-23": {
               busca: "pollyanna",
               nome: "Pollyanna de Oliveira",
               data: "SEGUNDA-FEIRA • 23/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM POLLYANNA DE OLIVEIRA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM POLLYANNA DE OLIVEIRA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-24": {
               busca: "mariangela",
               nome: "Mariangela Andrade",
               data: "TERÇA-FEIRA • 24/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM MARIANGELA ANDRADE",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM MARIANGELA ANDRADE",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-25": {
               busca: "kassia",
               nome: "Kassia Vieira",
               data: "QUARTA-FEIRA • 25/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM KASSIA VIEIRA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM KASSIA VIEIRA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-26": {
               busca: "renatta godoi",
               nome: "Renatta Godoi",
               data: "QUINTA-FEIRA • 26/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RENATTA GODOI",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RENATTA GODOI",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-27": {
               busca: "semiramis",
               nome: "Semíramis Marciano",
               data: "SEXTA-FEIRA • 27/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM SEMÍRAMIS MARCIANO",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM SEMÍRAMIS MARCIANO",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-28": {
               busca: "alzira",
               nome: "Alzira Inamine",
               data: "SÁBADO • 28/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM ALZIRA INAMINE",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM ALZIRA INAMINE",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-11-30": {
               busca: "kelly",
               nome: "Kelly Santtos",
               data: "SEGUNDA-FEIRA • 30/11/2026",
-              titulo: "ATENDIMENTO SOCIAL COM KELLY SANTTOS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM KELLY SANTTOS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-12-01": {
               busca: "fernanda miranda",
               nome: "Fernanda Miranda Pais",
               data: "TERÇA-FEIRA • 01/12/2026",
-              titulo: "ATENDIMENTO SOCIAL COM FERNANDA MIRANDA PAIS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM FERNANDA MIRANDA PAIS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-12-02": {
               busca: "milena",
               nome: "Milena Rocha",
               data: "QUARTA-FEIRA • 02/12/2026",
-              titulo: "ATENDIMENTO SOCIAL COM MILENA ROCHA",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM MILENA ROCHA",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-12-03": {
               busca: "renata martins",
               nome: "Renata Martins",
               data: "QUINTA-FEIRA • 03/12/2026",
-              titulo: "ATENDIMENTO SOCIAL COM RENATA MARTINS",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM RENATA MARTINS",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-12-04": {
               busca: "semiramis",
               nome: "Semíramis Marciano",
               data: "SEXTA-FEIRA • 04/12/2026",
-              titulo: "ATENDIMENTO SOCIAL COM SEMÍRAMIS MARCIANO",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM SEMÍRAMIS MARCIANO",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
             "2026-12-05": {
               busca: "tyemi",
               nome: "Tyemi Seigaki",
               data: "SÁBADO • 05/12/2026",
-              titulo: "ATENDIMENTO SOCIAL COM TYEMI SEIGAKI",
+              titulo: "EXPERIÊNCIA TERAPÊUTICA COM TYEMI SEIGAKI",
               descricao: "Conheça o perfil do profissional e saiba mais sobre seus atendimentos.",
             },
           };
@@ -552,15 +552,15 @@ export default function ConhecerTerapeutasPage() {
           if (!terapeuta?.perfil) return null;
 
           return (
-            <section className="experienciaPresenteDia" aria-label="Terapeuta do dia — Atendimento Social">
+            <section className="experienciaPresenteDia" aria-label="Terapeuta do dia — Experiência Terapêutica">
               <div className="experienciaDiaFoto">
                 {terapeuta.foto ? <img src={experiencia.busca === "oscar ahumada" ? "/oscar-ahumada-fundador.png" : terapeuta.foto} alt={`Foto de ${experiencia.nome}`} style={experiencia.busca === "oscar ahumada" ? { objectFit: "cover", objectPosition: "center top" } : undefined} /> : <span aria-hidden="true">✧</span>}
               </div>
               <div className="experienciaDiaTexto">
                 <span className="sobretitulo">{experiencia.data}</span>
                 <h2>TERAPEUTA DO DIA</h2>
-                <div className="experienciaDiaVoucher" aria-label={`Atendimento Social com ${experiencia.nome}: primeira sessão por R$ 35,00`}>
-                  <span className="experienciaDiaSelo">ATENDIMENTO SOCIAL • AURAMEETS</span>
+                <div className="experienciaDiaVoucher" aria-label={`Experiência Terapêutica com ${experiencia.nome}: primeira sessão por R$ 35,00`}>
+                  <span className="experienciaDiaSelo">EXPERIÊNCIA TERAPÊUTICA • AURAMEETS</span>
                   <strong>PRIMEIRA SESSÃO POR R$ 35,00</strong>
                   {dataBrasilia === "2026-10-27" && <span>Clareza profunda para desatar o que está travado.</span>}
                   <p>Primeira sessão com este terapeuta.</p>
@@ -569,7 +569,7 @@ export default function ConhecerTerapeutasPage() {
                 </div>
                 {terapeuta.whatsapp ? (
                   <a
-                    href={`${terapeuta.whatsapp.split("?")[0]}?text=${encodeURIComponent(`Olá! Conheci seu perfil na AuraMeets e gostaria de agendar minha primeira sessão pelo valor social de R$ 35,00.`)}`}
+                    href={`${terapeuta.whatsapp.split("?")[0]}?text=${encodeURIComponent(`Olá! Conheci seu perfil na AuraMeets e gostaria de agendar minha Experiência Terapêutica: primeira sessão por R$ 35,00.`)}`}
                     className="botaoPrincipal botaoVoucher"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -589,8 +589,8 @@ export default function ConhecerTerapeutasPage() {
 
 
         <section className="terapeutasDestaque" id="terapeutas-destaque">
-          <div className="ofertaSocial" aria-label="Atendimento Social: primeira sessão por 35 reais com cada terapeuta">
-            <h2>ATENDIMENTO SOCIAL</h2>
+          <div className="ofertaSocial" aria-label="Experiência Terapêutica: primeira sessão por 35 reais com cada terapeuta">
+            <h2>EXPERIÊNCIA TERAPÊUTICA</h2>
             <strong className="precoSocial">R$ 35,00</strong>
             <p>Primeira sessão com cada terapeuta.</p>
           </div>
@@ -1724,13 +1724,15 @@ export default function ConhecerTerapeutasPage() {
         }
 
         .home3 .cartaoTerapeuta .seloTerapeuta {
-          display: inline-flex; align-items: center; justify-content: center;
-          align-self: center; max-width: calc(100% - 36px);
-          box-sizing: border-box; margin: 0 18px 16px; padding: 7px 14px;
-          border-radius: 100px; background: #f0e4ff; color: #652d91;
-          font-family: Arial, Helvetica, sans-serif; font-size: 11px;
-          font-weight: 700; letter-spacing: .6px; line-height: 1.4;
-          text-align: center;
+          display: flex; align-items: center; justify-content: center;
+          align-self: center; width: calc(100% - 36px); max-width: 100%;
+          box-sizing: border-box; margin: 0 18px 18px; padding: 12px 10px;
+          min-height: 46px; border-radius: 12px;
+          background: #572383; color: #fff;
+          border: 1px solid #71399d;
+          font-family: Arial, Helvetica, sans-serif; font-size: 14px;
+          font-weight: 800; letter-spacing: .65px; line-height: 1.4;
+          text-align: center; overflow-wrap: anywhere;
         }
       `}</style>
     </main>
